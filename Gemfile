@@ -10,7 +10,7 @@ gem "sidekiq", "~> 8.1"
 gem "sidekiq-cron", "~> 2.4"
 
 # Authentication: passkeys (WebAuthn), emailed codes and social sign-in (OmniAuth: Google, Apple, Microsoft); sessions through Rails 8 built-in authentication. No passwords.
-gem "webauthn", "~> 3.5", ">= 3.5.1"
+gem "webauthn", "~> 3.5"
 gem "omniauth", "~> 2.4"
 gem "omniauth-rails_csrf_protection", "~> 2.0"
 gem "omniauth-google-oauth2", "~> 1.2"
@@ -24,7 +24,7 @@ gem "propshaft"
 gem "importmap-rails"
 
 # Storage: Cloudflare R2 through the S3 adapter; variants through libvips.
-gem "aws-sdk-s3", "~> 1.0"
+gem "aws-sdk-s3", "~> 1.246"
 gem "image_processing", "~> 1.12"
 
 # HTTP clients (Gemini and any other outside service).
